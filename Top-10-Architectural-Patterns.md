@@ -83,5 +83,6 @@ In this issue, we talk about:
 * **Structural**: Adapter, Bridge, Decorator, etc.
 
 * **Behavioral**: Command, Iterator, State, Strategy, etc.
+![](https://substackcdn.com/image/fetch/w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff96e490a-912d-41a0-a303-367538824b1e_3412x2205.png)
 
 Check the complete list of patterns here: [Design Patterns by Refactoring Guru](https://refactoring.guru/design-patterns)
