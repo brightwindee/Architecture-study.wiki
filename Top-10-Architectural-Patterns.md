@@ -36,8 +36,11 @@ In this issue, we talk about:
 * **클린 아키텍처**: 이 패턴은 관심사를 분리하고 구성 요소를 분리하여 시간이 지남에 따라 애플리케이션을 더 쉽게 유지 관리하고 변경할 수 있도록 강조합니다.
 
 ***
-
-
+<br>
+<br>
+<br>
+<br>
+<br>
 
 ## Architecture Patterns from different points of View 
 ([link](https://newsletter.techworld-with-milan.com/i/125894632/architecture-patterns-from-different-points-of-view))
