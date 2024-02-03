@@ -40,8 +40,7 @@ In this issue, we talk about:
 <br>
 
 ## Architecture Patterns from different points of View 
-([link](https://newsletter.techworld-with-milan.com/i/125894632/architecture-patterns-from-different-points-of-view))
-저희는 아키텍처를 바라보는 시각에 따라 여러 범주에서 몇 가지 아키텍처 스타일과 패턴을 식별했습니다:
+저희는 아키텍처를 바라보는 시각에 따라 여러 범주에서 몇 가지 아키텍처 스타일과 패턴을 식별했습니다. ([원문](https://newsletter.techworld-with-milan.com/i/125894632/architecture-patterns-from-different-points-of-view)):
 * **By Connections** - a way how to connect devices and applications.
 * **By Composition** - how we compose internal structures.
 * **By Events** - use it to decouple software components in an event-driven manner.
@@ -53,8 +52,7 @@ In this issue, we talk about:
 <br>
 
 ## Architecture Styles, Patterns, and Design Patterns
-[[원문](https://newsletter.techworld-with-milan.com/i/125894632/architecture-styles-patterns-and-design-patterns)]
-아키텍처 스타일, 패턴, 디자인 패턴을 명확히 구분할 필요가 있는 경우를 자주 볼 수 있습니다. 이러한 용어는 종종 명확한 정의가 필요하며 사람마다 다른 의미를 부여합니다. 좀 더 정확하게 정의해 보겠습니다.
+아키텍처 스타일, 패턴, 디자인 패턴을 명확히 구분할 필요가 있는 경우를 자주 볼 수 있습니다. 이러한 용어는 종종 명확한 정의가 필요하며 사람마다 다른 의미를 부여합니다. 좀 더 정확하게 정의해 보겠습니다.([원문](https://newsletter.techworld-with-milan.com/i/125894632/architecture-styles-patterns-and-design-patterns))
 
 ### Architectural Styles
 아키텍처 스타일과 아키텍처 패턴은 모두 소프트웨어 아키텍처에서 사용되는 디자인 전략입니다. 둘 다 높은 수준의 설계 솔루션을 표현하는 수단을 제공하지만 추상화 수준은 약간 다릅니다.
