@@ -35,7 +35,6 @@ In this issue, we talk about:
 
 * **클린 아키텍처**: 이 패턴은 관심사를 분리하고 구성 요소를 분리하여 시간이 지남에 따라 애플리케이션을 더 쉽게 유지 관리하고 변경할 수 있도록 강조합니다.
 
-***
 
 ## Architecture Patterns from different points of View 
 ([link](https://newsletter.techworld-with-milan.com/i/125894632/architecture-patterns-from-different-points-of-view))
@@ -48,7 +47,7 @@ In this issue, we talk about:
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2a8d378-956e-4957-87e4-cb7030eeb5ab_2790x1501.png)
 
 
-***
+
 ## Architecture Styles, Patterns, and Design Patterns
 [[원문](https://newsletter.techworld-with-milan.com/i/125894632/architecture-styles-patterns-and-design-patterns)]
 아키텍처 스타일, 패턴, 디자인 패턴을 명확히 구분할 필요가 있는 경우를 자주 볼 수 있습니다. 이러한 용어는 종종 명확한 정의가 필요하며 사람마다 다른 의미를 부여합니다. 좀 더 정확하게 정의해 보겠습니다.
