@@ -1,4 +1,4 @@
-[[원문: Top 10 Architectural Patterns (by DR MILAN MILANOVIĆ)](https://newsletter.techworld-with-milan.com/p/top-10-architectural-patterns?utm_campaign=post&utm_medium=web)]
+[[원문: Top 10 Architectural Patterns](https://newsletter.techworld-with-milan.com/p/top-10-architectural-patterns?utm_campaign=post&utm_medium=web) (by DR MILAN MILANOVIĆ)]
 
 In this issue, we talk about:
 * What are the 10 most common Architectural patterns?
