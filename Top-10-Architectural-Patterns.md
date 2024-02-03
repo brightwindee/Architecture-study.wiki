@@ -38,6 +38,7 @@ In this issue, we talk about:
 ***
 
 
+
 ## Architecture Patterns from different points of View 
 ([link](https://newsletter.techworld-with-milan.com/i/125894632/architecture-patterns-from-different-points-of-view))
 저희는 아키텍처를 바라보는 시각에 따라 여러 범주에서 몇 가지 아키텍처 스타일과 패턴을 식별했습니다:
@@ -49,6 +50,7 @@ In this issue, we talk about:
 ![](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe2a8d378-956e-4957-87e4-cb7030eeb5ab_2790x1501.png)
 
 ***
+
 
 
 
