@@ -76,3 +76,12 @@ In this issue, we talk about:
 
 ### Design Patterns
 디자인 패턴은 코드 베이스의 더 작은 영역에 초점을 맞추고 영향력이 미미하다는 점에서 아키텍처 패턴과 다릅니다(로컬 문제에 집중). 그럼에도 불구하고 디자인 패턴은 소프트웨어 설계의 일반적인 문제에 대한 구체적인 해결책입니다. 여기에는 클래스 생성을 하나의 객체로만 제한하거나 객체의 내부 상태가 변경될 때 모든 종속 객체에 통지하는 것 등이 포함될 수 있습니다. 이러한 패턴은 '디자인 패턴'이라는 책에 설명되어 있습니다: 재사용 가능한 객체 지향 소프트웨어의 요소"라는 1994년 Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides가 쓴 책에 설명되어 있습니다.
+
+패턴에는 세 가지 그룹이 있습니다:
+* **Creational**: Factory Method, Builder, Singleton, etc.
+
+* **Structural**: Adapter, Bridge, Decorator, etc.
+
+* **Behavioral**: Command, Iterator, State, Strategy, etc.
+
+Check the complete list of patterns here: [Design Patterns by Refactoring Guru](https://refactoring.guru/design-patterns)
