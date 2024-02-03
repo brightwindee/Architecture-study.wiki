@@ -7,7 +7,7 @@ In this issue, we talk about:
 * A free e-book on the architecture of Open-source applications.
 <br>
 
-## Top 10 Architectural Patterns [Markdown - Link](#Link)
+## Top 10 Architectural Patterns (#Link)
 소프트웨어 설계는 지정된 요구사항을 충족하기 위해 소프트웨어 시스템의 아키텍처, 구성요소, 모듈 및 인터페이스를 정의합니다. 소프트웨어 설계 단계에서는 시스템의 구조, 동작, 다른 시스템과의 상호 작용을 포함하여 시스템에 대한 높은 수준의 보기를 만듭니다. 여기에는 소프트웨어의 내부 구조와 조직에 대한 의사 결정이 포함됩니다.
 
 소프트웨어 설계 프로세스의 결과물은 소프트웨어 개발팀이 따라야 할 청사진 역할을 하는 일련의 설계 문서 또는 다이어그램입니다. 개발자는 소프트웨어 설계 계획을 따름으로써 최종 제품이 이해관계자의 요구사항을 충족하고 높은 품질을 보장할 수 있습니다.
